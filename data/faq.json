@@ -1,0 +1,64 @@
+{
+  "faqs": [
+    {
+      "id": "FAQ-001",
+      "question": "How long is probation, and what starts when it ends?",
+      "answer": "Probation lasts 90 days from the start date. During probation, employees work from the office unless a manager records an exception. After probation, policy WORK-REMOTE-3 allows up to 3 remote days each week. The wellness stipend WELL-600 and the 250 dollar home-office setup payment also begin after probation. Medical coverage starts on day one and does not wait for the end of probation."
+    },
+    {
+      "id": "FAQ-002",
+      "question": "What is Keylatch?",
+      "answer": "Keylatch is the required password manager for LumenPath company accounts. Employees store work passwords in Keylatch. Personal paper notebooks and browser-saved passwords are not acceptable for company systems. Interns do not receive a Keylatch account unless the people team grants one for a named project."
+    },
+    {
+      "id": "FAQ-003",
+      "question": "What is Bright Bites?",
+      "answer": "Bright Bites is the free snack shelf in the Cedar Falls kitchen. Employees and interns may take snacks from that shelf. The Portland studio does not have Bright Bites. Bright Bites is not part of the wellness stipend."
+    },
+    {
+      "id": "FAQ-004",
+      "question": "How do expense reports work?",
+      "answer": "Expense reports are submitted in the Harbor portal within 30 days of the purchase. Receipts are required above 25 dollars. The same Harbor portal is used for vacation requests, remote-day requests, and time entries. A vacation longer than 3 days must be requested at least 10 business days ahead."
+    },
+    {
+      "id": "FAQ-005",
+      "question": "Which benefits do interns receive?",
+      "answer": "Interns may use the Bright Bites snack shelf and they receive a laptop that must be returned on the last day. Interns do not receive parental leave, the 401k match, the wellness stipend, or the learning budget. Interns are paid through the internship agreement rather than the full-time benefits guide."
+    },
+    {
+      "id": "FAQ-006",
+      "question": "Is Founders Day a paid holiday?",
+      "answer": "Yes. Founders Day is March 12. The Cedar Falls and Portland offices are closed, and the day is a paid holiday for full-time employees. Interns are not scheduled that day and are not paid for it unless their internship agreement says otherwise."
+    },
+    {
+      "id": "FAQ-007",
+      "question": "Can the wellness stipend be moved into the learning budget?",
+      "answer": "No. WELL-600, the 600 dollar wellness stipend, and LEARN-1200, the 1,200 dollar learning budget, are separate. Money cannot be transferred from one to the other, and unused amounts do not combine at the end of the year."
+    },
+    {
+      "id": "FAQ-008",
+      "question": "Who answers handbook questions?",
+      "answer": "The people team answers handbook questions at people-team@lumenpath.example. Do not send personnel questions to a public project channel. The team aims to reply within 2 business days."
+    },
+    {
+      "id": "FAQ-009",
+      "question": "When does medical coverage start, and what plan is it?",
+      "answer": "Medical coverage starts on day one for full-time employees. The plan name is Northwind PPO. LumenPath pays 80 percent of the employee premium and 60 percent of the premium for enrolled dependents. Interns are not enrolled in Northwind PPO."
+    },
+    {
+      "id": "FAQ-010",
+      "question": "How should an employee record a day spent caring for a sick dependent?",
+      "answer": "Use policy code CARE-6 and note it on the Harbor time entry. A CARE-6 day is worked from home and does not reduce vacation or sick leave. The yearly limit is 6 days. Planned school holidays do not qualify. The employee's own illness uses sick leave under policy SICK-10 instead."
+    },
+    {
+      "id": "FAQ-011",
+      "question": "May employees share passwords to finish a task faster?",
+      "answer": "No. Passwords stay in Keylatch. Sharing a password, even with a teammate, is a conduct violation. Request access through the people team or the system owner instead."
+    },
+    {
+      "id": "FAQ-012",
+      "question": "Where is unused vacation documented?",
+      "answer": "Vacation balances, including the carryover of up to 5 unused days, are shown in Harbor. The Leave Policy explains that year-one employees receive 15 vacation days under policy PTO-15, and that the balance becomes 20 days after 2 full years."
+    }
+  ]
+}

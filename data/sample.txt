@@ -1,0 +1,42 @@
+LumenPath Labs Employee Handbook
+Workplace Guide
+
+1. Welcome
+
+LumenPath Labs builds calm analytics software for public libraries and community clinics. Employees use this workplace guide for day-to-day rules. Pay-related benefits are in the Benefits Guide. Time away from work is in the Leave Policy. Short answers are collected in the FAQ file. If two documents mention the same topic, follow the more specific rule and ask the people team when they seem to conflict.
+
+2. Offices
+
+The main office is in Cedar Falls, Iowa. A smaller studio is in Portland, Oregon. The Cedar Falls front desk is open from 8:30 to 17:30 on weekdays. Visitors sign in at the desk and wear a guest badge. Employees use a photo badge to enter. The Portland studio is appointment-only and does not accept unannounced visitors. Package deliveries for Cedar Falls go to the loading door on Maple Street, not to the front desk.
+
+3. Working hours
+
+A full-time schedule is 40 hours per week. Core collaboration hours are 10:00 to 15:00 in the employee's local time zone. Meetings that require a decision should be placed inside that window. Employees may shift the rest of their hours with manager approval, as long as the weekly total stays at 40 hours. The company does not expect answers in chat after 18:00 local time unless a manager marks the note as time-sensitive.
+
+4. Remote work, policy code WORK-REMOTE-3
+
+After the 90-day probation period, an employee may work remotely for up to 3 days in a calendar week. The other working days are spent in a LumenPath office. During probation, new employees work from the office unless a manager records a written exception in the Harbor portal. Remote days are requested in Harbor by Friday of the previous week. Core collaboration hours still apply on remote days. LumenPath does not hire employees who live outside the United States, and remote work is not a way to move abroad.
+
+5. Dependent-care days, policy code CARE-6
+
+An employee may take a dependent-care day and work from home when a child or adult dependent is ill. A dependent-care day does not reduce the vacation balance and does not reduce sick leave. The limit is 6 dependent-care days per calendar year. The employee notes CARE-6 on the Harbor time entry for that day. This policy is for unexpected care needs. A planned school holiday, a routine appointment booked weeks ahead, or a vacation with family is not a dependent-care day. Sick leave, which is for the employee's own illness, is described in the Leave Policy rather than here.
+
+6. Tools and security
+
+Company accounts are stored in the Keylatch password manager. Personal notebooks and browser-saved passwords are not allowed for company systems. Employees do not share Keylatch items with interns unless the people team grants access. Laptops are encrypted and must not be left in a parked car. Expense receipts and time entries are submitted in the Harbor portal. Policy questions go to the people team at people-team@lumenpath.example.
+
+7. Conduct
+
+Treat colleagues, library partners, and clinic partners with respect. Harassment, discrimination, and sharing private partner data outside approved systems are grounds for dismissal. Customer spreadsheets stay in the company drive. They are not sent to a personal email account. Questions about conduct go to the people team before they go to a public channel.
+
+8. Dress and workplace
+
+The office dress code is business casual. A visit to a library board may call for a collared shirt or blouse. Sandals are fine in the Cedar Falls office during June, July, and August. Headphones are welcome in open seating, but a person who walks up to a desk should be acknowledged.
+
+9. Food
+
+The Cedar Falls kitchen stocks the Bright Bites snack shelf. Snacks on that shelf are free for employees and interns. Personal food in the refrigerator should be labeled and taken home on Friday. The Portland studio does not have a Bright Bites shelf. Staff there may submit a monthly team-coffee receipt up to 40 dollars in Harbor.
+
+10. Equipment basics
+
+A full-time employee receives a laptop on the first day. The home-office setup payment and the wellness stipend are described in the Benefits Guide. Both of those funds begin after probation, not on day one. An intern receives a laptop for the internship and returns it on the last day. Lost badges are replaced by the front desk. The first replacement in a year is free, and later replacements cost 15 dollars, paid through Harbor.
